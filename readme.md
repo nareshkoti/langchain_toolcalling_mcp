@@ -12,7 +12,7 @@ langchain_toolcalling_mcp/
 ├── src/
 │   └── langchain_toolcalling_mcp/      # Main source code package (or langchain_toolcalling/)
 │       ├── customer_operations.py      # FastMCP server (HTTP transport on port 1018)
-│       └── client.py                   # MCP client / agent script (update name if different)
+
 ├── .env                                # Environment variables (API keys, secrets — do not commit)
 ├── .gitignore                          # Git ignore rules
 ├── .python-version                     # Pinned Python version for the project
